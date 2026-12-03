@@ -1,0 +1,78 @@
+; structure of macro file:
+; <- semi-colons depict a comment and will be ignored
+; group to open must match the .ini file's group name including "[]"'s
+; {} are required keywords when more than one is available
+; [] are optional keywords, {}'s within []'s are required keywords if that
+;   option is used.
+; commands:
+;   read {all | new} [from {subscribed | unsubscribed | <groupname>}]
+;     {all | new} - one of these must be present or the line will be skipped
+;       all - retrieves all messages
+;       new - retrieves only the newest messages
+;     [from [subscribed | unsubscribed | <groupname>]]
+;       subscribed - retrieves the messages from the subscribed list
+;       unsubscribed - retrieves the messages from the unsubscribed list
+;       <groupname> - retrieves the messages from the selected groupname, the
+;         groupname must be built correctly. Case is sensitive (since there are
+;         groups with capitals).
+;   subscribe to <groupname>
+;     <groupname> - group to subscribe to.
+;   unsubscribe from <groupname>
+;     <groupname> - group to unsubscribe from.
+;   quit [with save]
+;     [with save] - requests the saving of the newsrc before leaving, otherwise
+;       the newsrc is ignored
+
+;[University of MD]
+;read all                          /* EVERY message                           */
+;read all from subscribed          /* EVERY from subscribed groups            */
+;read all from unsubscribed        /* EVERY from unscribed groups             */
+;read all from rec.games.hack      /* EVERY from a single group               */
+;read new from rec.humor           /* all unread messages from a group        */
+;subscribe to rec.humor            /* subscribe to a group                    */
+;unsubscribe from rec.games.hack   /* unsubscribe from a group                */
+;quit with save                    /* exit and save [] sites newsrc           */
+
+NASA Headquarters
+comp.lang.c
+comp.lang.c++
+comp.os.ms-windows.advocacy
+comp.os.ms-windows.announce
+comp.os.ms-windows.apps
+comp.os.ms-windows.misc
+comp.os.ms-windows.programmer.misc
+comp.os.ms-windows.programmer.tools
+comp.os.ms-windows.programmer.win32
+comp.os.ms-windows.setup
+comp.os.msdos.programmer
+comp.protocols.tcp-ip.ibmpc
+comp.risks
+comp.sys.ibm.pc.soundcard
+soc.culture.african.american
+comp.sys.ibm.pc.games.action
+comp.sys.ibm.pc.games.adventure
+comp.sys.ibm.pc.games.announce
+comp.sys.ibm.pc.games.flight-sim
+comp.sys.ibm.pc.games.misc
+comp.sys.ibm.pc.games.rpg
+comp.sys.ibm.pc.games.strategic
+dc.driving
+comp.os.msdos.programmer.turbovision
+comp.os.ms-windows.nt.misc
+comp.os.ms-windows.nt.setup
+comp.os.ms-windows.programmer.controls
+comp.os.ms-windows.programmer.drivers
+comp.os.ms-windows.programmer.graphics
+comp.os.ms-windows.programmer.memory
+comp.os.ms-windows.programmer.multimedia
+comp.os.ms-windows.programmer.networks
+comp.os.ms-windows.programmer.ole
+comp.os.ms-windows.programmer.winhelp
+comp.os.ms-windows.video
+comp.sys.ibm.pc.soundcard.advocacy
+comp.sys.ibm.pc.soundcard.games
+comp.sys.ibm.pc.soundcard.misc
+comp.sys.ibm.pc.soundcard.music
+comp.sys.ibm.pc.soundcard.tech
+quit
+

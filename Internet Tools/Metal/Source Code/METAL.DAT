@@ -1,0 +1,1005 @@
+                                                           LL
+                                                           LL
+                      ^[Index         ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO
+            ^[How to Order  ]^A@Ü   ^[History       ]^A@Ü
+             A@ßßßßßßßßßßßßßßßß    ßßßßßßßßßßßßßßßß
+   ^[How to Order  ]^A@Ü  ^[History       ]^A@Ü  ^[Author Notes  ]^A@Ü
+    A@ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß
+*B 1,Main Help
+
+
+                         Welcome to
+                  Heavy Metal, Tin version
+             Copyright 1992-1995 by Carl Schelin
+                    All Rights Reserved
+
+                         QueryWare
+        Not to be used in a Commercial or Government
+            environment unless Fully Registered
+
+                         Now What?
+
+                     ^[Catalog       ]^
+
+
+
+
+
+
+
+
+*E
+
+*B 2,Warning
+
+           Warning, Offensive Material, Warning!
+
+   Internet News (USENET) WILL contain offensive material.  
+  This material is not the responsibility of anyone but the 
+  person who posted the message. Contacting your system 
+  administrator will have mixed results. Some will admonish 
+  the posting person, some will remove the message so as to 
+  not offend others, some will ignore you. Please check 
+  with your system adminstrator to see what the policies 
+  are. If you use Metal to contact outside NewsFeeds, 
+  contacting that SysAdmin may have interesting effects. 
+
+   The standard practice is to ignore the cretin and 
+  continue on to the next message. Some people like stirring
+  up trouble.
+
+   If you have trouble with this policy, please press <Esc> 
+  until Metal terminates. Thank You.
+                                            Carl Schelin
+  <Esc> to continue.                        Author of Metal
+*E
+
+*B 3,Metal
+
+       Why did I call it Heavy Metal, Tin version?
+
+ Well, even though I only accessed a MUD (Multi-User 
+ Dungeon) once, I really liked the concept of a dungeon 
+ available from a server.  I downloaded all the source code 
+ I could find; Myth (c++ screen oriented MUD), UberMud, 
+ tinyMud and others.  I also downloaded a program called 
+ Fugue.  This program was the client side of a Mud. It 
+ allowed a user a sophisticated method of access.  I started 
+ working on my own version and since Fugue is a music type, 
+ I decided on the name Metal.  
+
+ Tin is just version 1.0.  As Metal improves, I will 
+ increase this as is warranted.
+*E
+
+*B 4,Upgrade
+*E
+
+
+*B 5,Connect
+*E
+
+*B 6,BrowseGroups
+
+                    Browsing Group List
+
+  The Group Menu displays information in the following 
+ manner:
+
+  n rec.games.hack   - New messages are waiting
+  n-rec.humor        - New newsgroup with mail
+  u rec.humor.funny  - Unread messages in group
+    rec.pets.cats    - All messages have been read
+   -rec.politics     - New group, no mail (could be dead)
+
+  To access a group from the list, using the arrow keys to 
+ move to the group (or use <Alt>+<C>,<Enter>,<F> to create a
+ text string to search for). Press <Enter> to select the 
+ group.
+ 
+  When you have read the last article in the list, the 'n' 
+ /'u' designator will be deleted.
+
+                                                           LL
+*P
+
+  Access in off-line mode will cause all groups to be either
+ 'u' or ' '.
+
+  The Group Menu will default to sorted with the subscribed 
+ groups being at the top of the list (you access them more 
+ that the others).  You can have quicker access by turning 
+ sort=off in the [config] area of Metal.Ini. The subscribed 
+ groups will still be on top, but they will not be in order.
+
+
+
+
+
+
+
+
+
+
+
+                                                           LL
+*E
+
+*B 7,BrowseSubjects
+
+                    Browse Subject List
+
+  You are looking at all the current subjects for the 
+ selected newsgroup. They are in the order as they were 
+ retrieved from the server. 
+ 
+  From here you can retrieve either all or only the new 
+ articles from this group. Select <Alt>+<C>,<Enter>,<G> or 
+ <N>.
+ 
+  You can Post a new article from here by selecting the 
+ option from the menu (<Alt>+<C>,<Enter>,<P>). 
+*E
+
+*B 8,BrowseArticles
+
+                      Browse Articles
+
+  The status line will display the article number, the total
+ number of lines and the size of the article in bytes. If it
+ is over 65,000 bytes, a second block of memory was 
+ allocated.
+
+  Unlike other places within Metal, most of the commands are
+ available as short-cut keys as well as through the menu 
+ system. 
+
+  Following is the list of short-cut keys available. The 
+ keys are not case-sensitive.
+
+       <K> - Kill a subject
+       <F> - Find a text string
+       <A> - Look again
+       <N> - Move to the Next article
+       <B> - Move back one article
+                                                           LL
+*P
+
+       <R> - Reply to the current article
+       <T> - Follow the thread to the next article
+ <Alt>+<R> - Rotate by 13 (Rot-13) this article
+
+
+
+
+
+
+
+
+
+
+
+   ^[Kill          ]^A@Ü  ^[Find          ]^A@Ü  ^[Find Again    ]^A@Ü
+    A@ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß
+   ^[Next          ]^A@Ü  ^[Back          ]^A@Ü  ^[Reply         ]^A@Ü
+    A@ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß
+   ^[Thread        ]^A@Ü  ^[Rotate        ]^A@Ü  ^[Index         ]^A@Ü
+    A@ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßßAO LL
+*E
+
+*B 20,[Rotate        ]
+
+                        Rotate by 13
+
+  Rotate all characters by 13 (Rot-13) is a very simple 
+ encryption method where a person uploads an article that 
+ they feel would be offensive to someone on the net can 
+ protect the people who would be offended. This way, people
+ can post any article and have a reasonable chance of not 
+ being flamed for posting an obscene message. You have to 
+ execute this option to read this type of message. The next
+ paragraph is this paragraph Rot-13'd.
+
+  Ebgngr nyy punenpgref ol 13 (Ebg-13) vf n irel fvzcyr 
+ rapelcgvba zrgubq jurer n crefba hcybnqf na negvpyr gung 
+ gurl srry jbhyq or bssrafvir gb fbzrbar ba gur arg pna 
+ cebgrpg gur crbcyr jub jbhyq or bssraqrq. Guvf jnl, crbcyr
+ pna cbfg nal negvpyr naq unir n ernfbanoyr punapr bs abg 
+ orvat synzrq sbe cbfgvat na bofprar zrffntr. Lbh unir gb 
+ rkrphgr guvf bcgvba gb ernq guvf glcr bs zrffntr. Gur arkg
+ cnentencu vf guvf cnentencu Ebg-13'q.
+
+*E
+
+*B 21,File
+*E
+*B 22,Commands
+*E
+*B 23,Subscribe
+*E
+*B 24,Unsubscribe
+*E
+*B 25,Kill
+*E
+*B 26,GetAll
+*E
+*B 27,GetNew
+*E
+*B 28,Find
+*E
+*B 29,FindAgain
+*E
+*B 30,Regenerate
+*E
+*B 31,Settings
+*E
+*B 32,SysInfo
+*E
+*B 33,UserInfo
+*E
+*B 34,Sigs
+*E
+*B 35,Config
+*E
+*B 36,Colors
+*E
+*B 37,Edit
+*E
+*B 38,NewSite
+*E
+*B 39,OldSite
+*E
+*B 40,Help
+*E
+*B 41,New
+*E
+*B 42,Save
+*E
+*B 43,SaveAs
+*E
+*B 44,Exit
+*E
+*B 45,Next
+*E
+*B 46,Back
+*E
+*B 47,Reply
+*E
+*B 48,Thread
+*E
+*B 49,Post
+*E
+*B 50,Sites
+
+                       Site Selection
+
+  At this point, use the arrow keys to move between 
+ available sites. When you find the site you wish to view, 
+ select it by pressing <Enter>. If you wish to quit Metal, 
+ press <Esc>.
+ 
+  You may also use the menu bar by using the <Alt>+[key] 
+ selection method. <Alt>+<S> and <Enter> will allow you to 
+ create a new site, edit an existing one or remove one from 
+ the list.
+
+
+
+
+
+
+
+            ^[Menu Bar      ]^A@Ü   ^[Index         ]^A@Ü
+             A@ßßßßßßßßßßßßßßßß    ßßßßßßßßßßßßßßßß
+*E
+*B 51,Print
+*E
+*B 52,Shell
+*E
+
+*B 53,KillGlobal
+
+ 
+
+*E
+
+*B 54,KillText
+
+ 
+
+*E
+
+
+
+*B 100,CfgBad
+ ERROR 100: Bad Config
+*E
+*B 101,CfgLarge
+ ERROR 101: Config Too Large
+*E
+*B 102,CfgMem
+ ERROR 102: Insufficient Memory
+  Metal unloaded everything possible and was still unable     
+  to load the requested data. Use a memory manager to get 
+  more conventional memory or unload some TSR's.           
+*E
+*B 103,SavBad
+ ERROR 103: Can't Save
+*E
+*B 104,SavAbort
+ ERROR 104: Aborted Save
+*E
+*B 105,SavAccess
+ ERROR 105: 
+*E
+*B 106,GrpSub
+ ERROR 106: 
+*E
+*B 107,ArtKill
+ ERROR 107: 
+*E
+*B 108,ArtSave
+ ERROR 108: 
+*E
+*B 109,GrpUnSub
+ ERROR 109: 
+*E
+*B 110,BadIP
+ ERROR 110: 
+*E
+*B 111,BadSock
+ ERROR 111: 
+*E
+*B 112,InitErr
+ ERROR 112: Initialization Error
+  This error occurs when the FTP Ethernet Driver (EthDrv) is
+  not loaded into memory before loading Metal. Either you 
+  forgot or you wish to use Metal in Stand-Alone mode.
+*E
+*B 113,BadPath
+ ERROR 113: 
+*E
+*B 114,NoSubject
+ ERROR 114: No Subject List
+  Unable to open Subject.Lst in the requested path or 
+  Subject.Lst is a 0 byte file. Basically there are no 
+  subjects to read. An error has been popping up where there
+  really are subjects. If you think so, you can try backing 
+  out to the site list try again. I'm looking.
+*E
+*B 115,NoDel
+ ERROR 115: Unable to Delete Message
+  You should see one of three errors:
+  not found - Message cannot be found to delete. Metal 
+              deletes the message after reading, but if the 
+              message is still in memory (you haven't read 
+              another message yet), you can still read it. LL
+*P
+  r/o error - You don't have the rights to delete this 
+              message. Either it was attrib'd read only or 
+              it's a network and you don't have the rights 
+              to delete there.
+  unknown   - The message is unavailable for some other
+              reason.                                      LL
+*E
+*B 116,NotFound
+ ERROR 116: Article Requested Not Found
+  The news articles are being read off-line and this article 
+  either was deleted or was not originally captured.
+*E
+*B 117,NoConnect
+ ERROR 117: 
+*E
+*B 118,RealErr
+ ERROR 118: 
+*E
+*B 119,ErrConnect
+ ERROR 119: Error Connecting
+  "gethostbyaddr: error 2" means that you aren't registered 
+  on the Domain Name Server.  You must contact your IP 
+  administrator or NNTP server administrator. 
+
+                                                           LL
+*P
+  When you get this message, it means that you have limited 
+  capabilities much like a guest account.  Here at NASA, 
+  one of the sites where this software was developed, it 
+  meant that I was unable to post (and saw some strange 
+  error messages).
+                                                           LL
+*E
+*B 120,Goodbye
+ ERROR 120: 
+*E
+*B 121,BadGroup
+ ERROR 121: 
+*E
+*B 122,UnkCode
+ ERROR 122: 
+*E
+*B 123,Wow
+ ERROR 123: 
+*E
+*B 124,Posted
+ ERROR 124: 
+*E
+*B 125,NotPosted
+ ERROR 125: 
+*E
+*B 126,Debug
+ ERROR 126: Debug
+  This is used to hold a temporary message. A user would 
+  not normally see this message unless I left one in as a 
+  place-holder during work on a particular area of Metal. 
+*E
+*B 127,SoLong
+ ERROR 127: 
+*E
+*B 128,Abort
+ ERROR 128:
+*E
+*B 129,Trashed
+ ERROR 129: Garbaged Command
+  This is essentially a Syntax error returned from the 
+  server. It means that parameter to a command was garbled.
+  Something like "ARTICLE *" will cause this error.
+*E
+*B 130,Denied
+ ERROR 130: Posting Denied
+  When this server was accessed, the startup code stated 
+  that posting will not be allowed. 
+*E
+*B 131,NoPosting
+ ERROR 131: Unpostable Group
+  This group is designated as no posting regardless of what
+  the setup of the server is. It is usually in place for a 
+  moderated group not using the 'm' flag. Newer groups will
+  use the 'm' flag.
+*E
+*B 132,Moderated
+ ERROR 132: Moderated Group
+  This group is moderated. Read the FAQ posting or the .d 
+  group related to this group for the proper method of 
+  posting. Generally you will be required to send a message
+  to the moderator.
+*E
+*B 133,Bypass
+ ERROR 133: Bypass Posting Restrictions
+*E
+*B 134,Command
+ ERROR 134: Can't Load COMSPEC
+*E
+*B 135,MaxOlds
+ ERROR 135: Exceed the number of Olds
+  In the group directory you have a file named 
+  <username>.Old. This file is a list of all the articles
+  you have read in this group. When you exceed the max
+  number of articles that can be listed in a newsgroup
+  this message will popup and only the last "X" articles
+  will be marked as read. Since you can't have more than
+  "X" articles displayed anyway you will still be able
+  to work, but you should edit this file to remove the
+  older articles from the list. It can speed up access
+  to some groups.
+*B 190,Dictionary
+
+         Dictionary of Common Acronyms and Phrases
+
+  IMO     - In My Opinion
+  IMHO    - In My Humble Opinion
+  IMNSHO  - In My Not So Humble Opinion
+  WRT     - With Regards To
+  Smilies - Emotion for E-Mail
+    :-)    - Smilie            To take with a grain of salt
+    ;-)    - Winking Smilie    Know what I mean? *Wink* *Wink*
+    :-P    - Tongue Out        *thhhpppptttt*
+*E
+*B 200,[Catalog       ]
+AO
+                          Catalog
+
+   ^[Network Pgms  ]^A@ÜAO -  3+Share Specific Programs
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[Network Utils ]^A@ÜAO -  Generic Administration Utilities
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[Utilities     ]^A@ÜAO -  General Utilities
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[PC Board Games]^A@ÜAO -  BBS Doors for PCBoard
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[Gaming Utils  ]^A@ÜAO -  AD&D Gaming Programs
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[Games         ]^A@ÜAO -  Games
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[Norton Guides ]^A@ÜAO -  Programming/AD&D Databases
+    A@ßßßßßßßßßßßßßßßßAO
+   ^[How to Order  ]^A@Ü  ^[History       ]^A@Ü  ^[Author Notes  ]^A@Ü
+    A@ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß   ßßßßßßßßßßßßßßßß
+                      ^[Index         ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO
+*E
+
+*B 201,[Network Pgms  ]
+AO
+                      Network Programs
+
+   These programs were written to facilitate the 
+ administration of a 3+Share LAN.  They are statistical or 
+ configuration programs.  All three are specific to 3+Share 
+ since they use the 3? commands or configure the Menu 
+ system.
+
+                        NetCD v2.10
+
+   NetCD graphically displays the drive utilization for a 
+ 3Com Network.  Through a Dos Shell, 3f Stat is executed on 
+ each server with the output redirected to a file.  That 
+ file is then parsed and the report is displayed to the 
+ screen.
+
+
+
+
+                                                           LL
+*P
+
+AO                     NetCDC v1.00
+
+   NetCDC is the command line equivalent of NetCD.  It is 
+ executed at night and reports the amount of drive space to 
+ the administrator.  A seperate report is displayed which 
+ contains a listing of any partition that exceeds a limit 
+ set at the command line.
+ 
+                       MConfig v2.90
+
+   MConfig is a configuration tool for a user's 
+ Profile.Sys.  MConfig supports all documented and 
+ undocumented configuration options for all 3+ programs 
+ that use Profile.Sys.  The primary use of MConfig is to 
+ allow the user to see the actual colors for 3+Menus that 
+ will be used.
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E
+
+*B 202,[Network Utils ]
+AO
+                     Network Utilities
+
+   These utilities assist in the standard administration of 
+ a 3+Share network.
+
+                         Admin v1.1
+
+   Admin searches each domain and lists all users that are 
+ designated ADMIN.  The search can be limited to a single 
+ domain.
+
+                         Alias v1.1
+
+   Alias searches each domain and lists all Aliases with 
+ their Username.  If there is no corresponding match, an 
+ error will be listed.  Searchs can be limited to a single 
+ domain and the results can be limited to displaying only 
+ the bad Aliases.
+
+                                                           LL
+*P
+
+AO                     ChkMail v1.0
+
+   ChkMail is used with 3Com's 3+Mail.  It queries the mail 
+ software and returns an errorlevel based upon whether you 
+ have mail waiting.  Messages are also displayed.
+
+                        DirUser v1.0
+
+   DirUser searches all domains and displays all the user's 
+ group memberships, aliases and some info about the user's 
+ workstation.
+
+                         Group v1.1
+
+   Group searchs all Groups in all domains and lists all 
+ group members that have been deleted as a user. Searches 
+ can be limited to a single domain.
+
+
+                                                           LL
+*P
+
+AO                     SetEnv v1.0
+
+   By specifying Video Mode, Username or Ethernet Address 
+ and the environment variable name on the command line, the 
+ correct information will be stored as an environment 
+ variable to be retrieved at need.
+
+
+
+
+
+
+
+
+
+
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E 
+
+*B 203,[Utilities     ]
+AO
+                         Utilities
+
+   These utilities are generic and used for my normal 
+ day-to-day operation of the LAN.  Each was written in 
+ response to a need at the time.  Most of them, I still use 
+ every day.
+
+                        ChkDate v1.0
+
+   ChkDate takes two filenames passed to it via the command 
+ line and returns an errorlevel based upon the dates of 
+ each file and which one is the newest.
+
+                        DosVer v1.0
+
+   DosVer returns the major Dos Version as an errorlevel.  
+ Dos v5.0 returns an errorlevel of 5.
+
+
+                                                           LL
+*P
+
+AO                     DOWeek v1.0
+
+   DOWeek returns an errorlevel based upon the day of week. 
+ The errorlevel returned starts at 1 for Sunday and ends
+ with 7 for Saturday.
+
+                         Free v2.05
+
+   Free returns the available space on each drive with the 
+ drive type, current directory on that drive, and total 
+ space.  Using switches, you can display the output 
+ graphically (as per NetCD), complete text as to the Dos 
+ version and type of drive and sector, cluster and percent 
+ used.  Modifiable through a switch.
+
+
+
+
+
+                                                           LL
+*P
+
+AO                     GetScrn v1.0
+
+   GetScrn grabs a portion of the screen and saves both the 
+ text and attributes to a filename that is passed on the 
+ command line.  When you wish to restore that portion of 
+ the screen, execute GetScrn with only the filename as a 
+ parameter and it is restored.
+
+                         IfDir v1.0
+ 
+   IfDir returns an errorlevel based on the existance of a 
+ passed subdirectory or file (per "If Exist").
+ 
+                         Lock v1.0
+
+   Lock allows the user to set CapsLock, NumLock or both.
+
+
+
+                                                           LL
+*P
+
+AO                    OnceADay v1.0
+
+   OnceADay compares today's date with the date of a file 
+ passed and returns an errorlevel.
+
+                        QColor v1.1
+
+   QColor returns an errorlevel based on the type of 
+ display adapter installed in your system.  QColor can 
+ return an errorlevel based on whether its color or 
+ monochrome as well.
+
+                        Search4 v1.0
+
+   Search4 accepts a passed filename and returns an 
+ errorlevel based on whether that filename exists in the 
+ path.
+
+
+                                                           LL
+*P
+
+AO                     Status v1.1 
+
+   Status returns information about the current system 
+ including Dos version, BIOS date, EMS driver version, 
+ number of pages of EMS installed and the amount free.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E
+
+*B 204,[PC Board Games]
+AO
+                      Classroom v202
+
+   Leave single line comments on a desk. Other callers 
+ leave comments and they eventually scroll off.
+
+   Bathroom suppliment allows the leaving of multi-lined 
+ messages on a wall.
+
+                    Super Startrek v1.4
+
+   Save the galaxy by killing Klingons. Writes a score file 
+ to a bulletin.
+
+                      Millionare v1.1
+
+   Very simple game. Buy and sell stock, inherit money and 
+ make a million before dying of old age.
+
+
+                                                           LL
+*P
+
+AO                   Flip-A-Coin v1.1
+
+   Very simple game. Out guess the computer. Computer
+ tries to figure out your pattern and beat it.
+
+                       PCBScreen v1.1
+   Displays what an ANSI screen will look like at line 
+ lengths so you'll know what they will look like to people 
+ who call your Board. 
+
+
+
+
+
+
+
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E
+
+*B 205,[Gaming Utils  ]
+AO
+            The Computerized Dungeon Master v5.0
+
+   The Computerized Dungeon Master takes most of the 
+ drudgery away from running an AD&D game. TCDM keeps track 
+ of up to 44 characters and 44 monsters, time, date, LOST, 
+ wandering monsters, light and light tracking. Marching 
+ orders and attack layouts, combat and context sensitive 
+ help (a la TCXL) are available.
+
+   I'm still working on making it work. Nov 23rd was the 
+ first run of the newly updated program.
+
+   In the works is taking the NetBIOS library from Dot2Dot 
+ and the new Character Generation Program and having it 
+ function on a network.
+
+
+
+
+                                                           LL
+*P
+
+AO                     CharGen v1.1
+
+   CharGen allows the quick generation of a character for 
+ AD&Dr1. There are selections for the type of die rolling 
+ system you want to use and the colors are user modifiable.
+
+   Once I get TCDM working correctly, I will get this 
+ program converted for AD&Dr2.
+
+                        Travel v1.0
+
+   Travel is a character generation program for 
+ MegaTraveller.  It takes care of all skill rolls and 
+ prints out the data so you can transfer it to a character 
+ sheet.
+
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E
+
+*B 206,[Games         ]
+AO
+                           Games
+
+   These games were written more for the practice than any 
+ attempt to garner money.  I had a friend write a game and 
+ he released it and made a few bucks.  He egged me on to 
+ send Startrek out and it has since picked up about 150 
+ registered users.
+
+                      3d Startrek v1.8
+
+   3d Startrek is a text based game.  The 3d means that 
+ there is an 8 x 8 x 8 galactic grid rather than the normal 
+ 8 x 8 grid.
+
+   There is an improved user interface with user definable 
+ colors, comments from the crew as the situation warrents, 
+ saboteurs, increased energy, more starbases and more 
+ Klingons.
+
+                                                           LL
+*P
+
+AO                     Dot2Dot v2.1
+
+   Remember taking a piece of paper, laying out a grid of 
+ dots and then taking turns with a friend seeing how many 
+ squares you can complete? This is the computerized 
+ version.
+
+   Written to show my daughter how to play, I have improved 
+ it over the years and am now working on a version that 
+ will run across a Network using NetBIOS.
+
+                         Video v1.0
+
+   The All-Purpose Video Game Instruction Kit. This is a 
+ computerized version of a Mad Magazine fill in the blanks 
+ article.
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E
+
+*B 207,[Norton Guides ]
+AO
+                       TechBase v1.0
+
+   Technical information gathered from other technical 
+ sources. Video, network, and fixed disk settings, 
+ interrupts and DMA settings, fixed disk drive types, 
+ cylindars and heads, POST error messages.
+
+                         Tcxl v2.9
+
+   Written for TCXL v6.02.00. This breaks down the 
+ documentation into it's logical sections including header 
+ files, expanded assistance on color selection including 
+ help screens. 
+
+                       Norton Guides
+
+   The Norton Guides documentation on disk.  The logical 
+ place for the documentation would be in a Norton Guides 
+ file. 
+                                                           LL
+*P
+
+AO                     DM's Screen
+
+   This contains random encounter tables for dungeon and 
+ outdoor encounters. Some additional useful tables and 
+ information.
+
+   Very extensive equipment list with prices, weights, 
+ encumbrances and notes, purchasable animals, armor and 
+ weapons, material components and where to find them, items 
+ of transportation.
+
+   Character Generation tables for AD&Dr1 rules. I am 
+ transferring to AD&Dr2 in the near future and will have an 
+ updated generation soon.
+
+
+
+
+
+                                                           LL
+*P
+
+AO                      Spell Book
+
+   Contains Wizard, Priest and Psionicist spells (or 
+ powers) from The Player's Handbook, The Complete Mage 
+ Handbook, Spelljammer, some modules and The Internet 
+ Spellbook.
+
+                      Borland C++ v3.1
+
+   The original Norton Guides for TurboC was for v1.0. I 
+ have updated the database and increased the size to almost 
+ double the original. Graphic based functions are included, 
+ examples have been tested (and included or corrected where 
+ necessary).
+
+   Information on C++ has been partially added, but they 
+ are not actually functions but rules so they may not be 
+ added.
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO                    LL
+*E
+
+*B 208,[How to Order  ]
+AO
+			How to Order
+
+   Fill out the Order Form located with the distribution 
+ disk or archive, fill it out and send it to:
+
+    Carl Schelin
+    3925 Penshurst Lane #101
+    Woodbridge VA  22192
+
+    (703) 878-4391
+
+
+
+
+
+
+
+
+                      ^[Catalog       ]^A@Ü
+                       A@ßßßßßßßßßßßßßßßßAO
+*E
+
+*B 220,[Index         ]
+
+*E
+*B 221,About
+*E
+*B 222,Disclaimer
+
+                         Disclaimer
+
+ Metal was written for the entertainment of Carl Schelin. If
+ it doesn't do what you want it to do, you have the 
+ following options:
+
+    1) RTFM in case you missed something or an alternate way
+       of doing what you wanted to do.
+
+    2) Contact me. Best bet would be by leaving a message in
+       the news.newsgroups.reader newsgroup since my current
+       E-Mail address is long. You may have to register 
+       depending on what you want.
+
+    3) Wait for it to come out in a newer version (if you 
+       don't contact me, it may never come out). 
+
+    4) Tough it out. Live with it. Write your own and bother
+       everyone else. That's what I did.
+*E
+

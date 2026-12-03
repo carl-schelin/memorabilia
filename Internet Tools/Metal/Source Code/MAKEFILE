@@ -1,0 +1,79 @@
+OBJS=\
+main.obj \
+article.obj \
+config.obj \
+fileio.obj \
+group.obj \
+sortgrp.obj \
+options.obj \
+post.obj \
+process.obj \
+socket.obj \
+subject.obj \
+sortsub.obj \
+utility.obj \
+metal.hlp \
+makefile
+
+#   cl back\swapl.obj *.obj $(DEFINED) /FeMetal.Exe /F 1000 /link /SE:300 /NOE /NOI $(MODEL)pc.lib $(MODEL)socket.lib $(MODEL)netlib.lib tcxlm6$(MODEL).lib
+
+MODEL=L
+SWITCHES=/A$(MODEL) /Od /Gs /Gd /W4 /c
+
+.c.obj:
+  cl $(SWITCHES) {$< }
+
+metal.exe : $(OBJS)
+   link /E /SE:300 /Stack:0x3000 @&&|
+..\back\swapl.obj+
+main.obj+
+article.obj+
+config.obj+
+fileio.obj+
+group.obj+
+sortgrp.obj+
+options.obj+
+post.obj+
+process.obj+
+socket.obj+
+subject.obj+
+sortsub.obj+
+utility.obj /farcall
+Metal.Exe /NOE /NOI
+NUL
+$(MODEL)pc.lib+
+$(MODEL)socket.lib+
+$(MODEL)netlib.lib+
+tcxlm6$(MODEL).lib
+;
+|
+
+metal.hlp : metal.dat
+   -makhlp metal.dat metal.hlp
+
+main.obj : main.c main.h
+
+article.obj : article.c main.h
+
+config.obj : config.c main.h
+
+fileio.obj : fileio.c main.h
+
+group.obj : group.c main.h
+
+sortgrp.obj : sortgrp.c main.h
+
+options.obj : options.c main.h
+
+post.obj : post.c main.h
+
+process.obj : process.c main.h
+
+socket.obj : socket.c main.h
+
+subject.obj : subject.c main.h
+
+sortsub.obj : sortsub.c main.h
+
+utility.obj : utility.c main.h
+
