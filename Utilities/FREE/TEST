@@ -1,0 +1,67 @@
+
+0 - Block Device             off
+ 0 - IOCTL supported          on
+  0 - non-IBM format           on
+   0 - Device is remote         on
+||||
+     0 - OPEN/CLOSE/RemMeadia calls supported
+      0 - reserved
+       0 - Driver.Sys
+        0 - Driver.Sys
+|||| ||||
+          0 - reserved
+           0 - Dos 3.2 Generic IOCTL call supported (cmd 13h, 17 and 18) 440C 0D 0E 0F
+            0 - reserved
+             0 - reserved
+|||| |||| ||||
+               0 - reserved
+                0 - reserved
+                 0 - 32 bit sector addressing
+                  0 - reserved
+|||| |||| |||| ||||
+0000 1000 0000 0000 0x0800) remote = VDISK;
+0000 1000 0000 0010 0x0802) remote = BERNOULLI;
+0000 1000 0100 0000 0x0840) remote = LOCAL;      /*  3.x Dos                 */
+0000 1000 0100 0010 0x0842) remote = LOCAL40;    /*  4.x Dos                 */
+0000 1000 1100 0010 0x08c2) remote = ESDI50;     /*  5.x ESDI drive          */
+0000 1001 0100 0010 0x0942) remote = LOCAL50;    /*  5.x Dos                 */
+0001 0000 0000 0000 0x1000) remote = BRIDGE;     /*  Bridge drive on ps/2    */
+0001 0111 0101 0110 0x1756) remote = LANMAN;     /*  LAN Mgr and Share       */
+0001 0111 1000 1110 0x178e) remote = SHARE16;    /*  3+Share v1.6 on 3.31    */
+0001 0111 1111 0110 0x17f6) remote = PCLAN;      /*  IBM PC Lan              */
+0001 1001 1110 1000 0x19e8) remote = PATHWORKS;  /*  DEC Pathworks on 4.0    */
+0010 0000 0000 0000 0x2000) remote = ADJRAM;     /*  AdjRam from G.Cramblitt */
+0010 1000 0000 0000 0x2800) remote = QUICKMEM;   /*  Intel Quickmem VDisk    */
+0100 0000 0000 0000 0x4000) remote = XPANDISK;   /*  XPanDisk from PCMag     */
+0100 0000 0010 0000 0x4040) remote = BRIDGE40;   /*  Bridge drive on 4.x     */
+0100 0000 0010 0010 0x4042) remote = SYQUEST50;  /*  Syquest external on 5.x */
+0100 1000 0000 0000 0x4800) remote = VGADISK;    /*  VgaDisk from T.Frandsen */
+0100 1000 0010 0000 0x4840) remote = EXTERN;
+0100 1000 0010 0010 0x4842) remote = SYQUEST40;  /*  Syquest external on 4.x */
+0110 0000 0000 0000 0x6000) remote = VDSKDD;     /*  VDiskDD from V.Lanin    */
+0110 1000 0010 0010 0x6842) remote = SCSI50;     /*  SCSI on Dos 5.x         */
+1000 1000 0010 0000 0x8840) remote = SUBST;      /*  Subst for Dos 3.x       */
+1000 1000 0010 0010 0x8842) remote = SUBST40;    /*  Subst for Dos 4.x       */
+1000 1001 0010 0010 0x8942) remote = SUBST50;    /*  Subst for Dos 5.x       */
+1101 1000 0111 0011 0xd873) remote = PCNFS;      /*  PCNFS Lan software      */
+1110 1000 0010 0010 0xE842) remote = SCSISUB50;  /*  Subst for SCSI/5.x      */
+|||| |||| |||| ||||
+                  0 - standard input
+                 0 - standard output
+                0 - device is NUL
+               0 - device is CLOCK$
+|||| |||| ||||
+             0 - device is special (int 29 fast console output)
+            0 - reserved
+           0 - Generic IOCTL call supported (cmd 13) see ax = 440c/440d
+          0 - reserved
+|||| ||||
+        0 - reserved
+       0 - reserved
+      0 - reserved
+     0 - OPEN/CLOSE/RemMedia calls supported
+||||
+   0 - reserved
+  0 - Dos 3+ output until busy support
+ 0 - IOCTL supported (se ah=44)
+0 - Character Device
